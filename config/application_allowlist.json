@@ -1,0 +1,29 @@
+{
+  "chrome": [
+    "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "chrome"
+  ],
+  "notepad": [
+    "C:\\Windows\\System32\\notepad.exe",
+    "notepad"
+  ],
+  "calculator": [
+    "C:\\Windows\\System32\\calc.exe",
+    "calc"
+  ],
+  "explorer": [
+    "C:\\Windows\\explorer.exe",
+    "explorer"
+  ],
+  "task manager": [
+    "C:\\Windows\\System32\\Taskmgr.exe",
+    "taskmgr"
+  ],
+  "command prompt": [
+    "C:\\Windows\\System32\\cmd.exe",
+    "cmd"
+  ],
+  "vscode": [
+    "code"
+  ]
+}
